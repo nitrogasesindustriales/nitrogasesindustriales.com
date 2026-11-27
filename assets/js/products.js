@@ -63,6 +63,14 @@ const SERVICES  = [
         name:'VENTA VALVULAS NITRÓGENO ARGON CO2 OXIGENO ACETILENO',
         image:'VENTA VALVULAS NITRÓGENO ARGON CO2 OXIGENO ACETILENO',
     },
+    {
+        name:'VENTA DE NITRÓGENO LÍQUIDO',
+        image:'VENTA CILINDROS NITRÓGENO ARGON ACETILENO CO2 OXÍGENO MEZCLA',
+    },
+    {
+        name:'VENTA DE OXÍGENO LÍQUIDO',
+        image:'RECARGA OXIGENO INDUSTRIAL',
+    },
     
 ]
 {/* <a href="https://storyset.com/shopping">Shopping illustrations by Storyset</a> */}
@@ -71,7 +79,7 @@ $(document).ready(function() {
     box.empty();
 
     $.each(SERVICES, function (key, i) {
-        box.append(`<div class="col-lg-6 col-md-6 col-sm-12 shop-block">
+        box.append(`<div class="col-lg-4 col-md-6 col-sm-12 shop-block">
         <div class="shop-block-one wow fadeInUp animated" data-wow-delay="00ms"
             data-wow-duration="1500m">
             <div class="inner-box">
@@ -87,7 +95,7 @@ $(document).ready(function() {
                     <p>
                     </p>
                     <div class="btn-box">
-                        <a target="_blank" href="https://api.whatsapp.com/send?phone=573222439710&text=Hola%20quisiera%20información%20sobre%20${i.name}" class="theme-btn btn-two">Cotizar</a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://api.whatsapp.com/send?phone=573222439710&text=${encodeURIComponent(`Hola, quisiera cotizar: ${i.name}`)}" class="theme-btn btn-two"><i class="fab fa-whatsapp"></i> Cotizar por WhatsApp</a>
                     </div>
                 </div>
             </div>

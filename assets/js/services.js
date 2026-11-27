@@ -32,6 +32,14 @@ const SERVICES  = [
         name:'VENTA DE PORTACILINDROS',
         image:'sales_6.svg',
     },
+    {
+        name:'VENTA DE NITRÓGENO LÍQUIDO',
+        image:'sales.svg',
+    },
+    {
+        name:'VENTA DE OXÍGENO LÍQUIDO',
+        image:'sales.svg',
+    },
 ]
 {/* <a href="https://storyset.com/shopping">Shopping illustrations by Storyset</a> */}
 $(document).ready(function() {

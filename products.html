@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -105,12 +105,22 @@
       <!-- End Page Title -->
 
       <!-- shop-page-section -->
-      <section class="shop-page-section">
+      <section class="shop-page-section products-page">
         <div class="auto-container">
+          <div class="products-intro">
+            <span class="products-eyebrow">Catálogo Nitrogases</span>
+            <h2>Soluciones para tus procesos industriales</h2>
+            <p>Encuentra gases, equipos y servicios especializados. Cotiza por WhatsApp y te ayudamos a elegir la opción adecuada para tu operación.</p>
+          </div>
+          <div class="products-benefits" aria-label="Beneficios">
+            <div><i class="fas fa-industry"></i><span>Opciones para uso industrial</span></div>
+            <div><i class="fas fa-headset"></i><span>Asesoría personalizada</span></div>
+            <div><i class="fab fa-whatsapp"></i><span>Cotización directa</span></div>
+          </div>
           <div class="row clearfix">
             <div class="col-sm-12 content-side">
               <div class="our-shop">
-                <div class="row clearfix box_products"></div>
+                <div class="row box_products" aria-label="Catálogo de productos"></div>
               </div>
             </div>
           </div>
@@ -122,10 +132,27 @@
     </div>
 
     <style>
-      .image-box {
-        width: 50%;
-        margin: auto;
-      }
+      .products-page { padding: 78px 0 90px; background: #f6f8fb; }
+      .products-intro { max-width: 720px; margin: 0 auto 34px; text-align: center; }
+      .products-eyebrow { display: inline-block; margin-bottom: 12px; color: #087f8c; font-size: 12px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; }
+      .products-intro h2 { margin: 0 0 14px; color: #172b45; font-size: clamp(27px, 3vw, 38px); line-height: 1.2; }
+      .products-intro p { margin: 0; color: #687789; font-size: 16px; line-height: 1.75; }
+      .products-benefits { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 auto 38px; }
+      .products-benefits div { display: flex; align-items: center; gap: 10px; padding: 12px 17px; border: 1px solid #e5ebf1; border-radius: 8px; background: #fff; color: #405166; font-size: 13px; font-weight: 600; }
+      .products-benefits i { color: #07828d; font-size: 16px; }
+      .products-page .shop-block { margin-bottom: 26px; }
+      .products-page .shop-block-one { height: 100%; }
+      .products-page .shop-block-one .inner-box { display: flex; height: 100%; flex-direction: column; overflow: hidden; border: 1px solid #e7edf2; border-radius: 12px; background: #fff; box-shadow: 0 8px 24px rgba(28, 48, 71, .06); transition: transform .25s ease, box-shadow .25s ease; }
+      .products-page .shop-block-one .inner-box:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(28, 48, 71, .12); }
+      .products-page .shop-block-one .image-box { display: flex; width: 100%; height: 225px; align-items: center; justify-content: center; margin: 0; padding: 24px; background: #fff; }
+      .products-page .shop-block-one .image-box img { width: 100%; height: 100%; object-fit: contain; }
+      .products-page .shop-block-one .lower-content { display: flex; flex: 1; flex-direction: column; padding: 21px 23px 24px; }
+      .products-page .shop-block-one .lower-content .shape, .products-page .shop-block-one .lower-content > span, .products-page .shop-block-one .lower-content h6, .products-page .shop-block-one .lower-content p { display: none; }
+      .products-page .shop-block-one .lower-content h4 { min-height: 48px; margin: 0 0 18px; color: #1b3049; font-size: 16px; font-weight: 700; line-height: 1.5; }
+      .products-page .shop-block-one .btn-box { margin-top: auto; }
+      .products-page .shop-block-one .theme-btn { display: block; width: 100%; border-radius: 6px; text-align: center; }
+      @media (max-width: 767px) { .products-page { padding: 54px 0 62px; } .products-intro { margin-bottom: 25px; } .products-benefits { margin-bottom: 27px; } .products-benefits div { width: 100%; justify-content: center; } .products-page .shop-block-one .image-box { height: 205px; } }
+      @media (prefers-reduced-motion: reduce) { .products-page .shop-block-one .inner-box { transition: none; } }
     </style>
 
     <!-- jequery plugins -->
